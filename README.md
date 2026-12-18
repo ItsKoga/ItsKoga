@@ -28,7 +28,7 @@ An unofficial all-in-one container for the social media platform [Brightbean Stu
 
 The yearly Easter event for the [Drachen Kult](https://drachenkult.com) Discord community: collect eggs, bake cakes, throw eggs at friends and fight for the leaderboard. Improved every year since 2024.
 
-`Python` · `py-cord` · `MySQL`
+`Python` · `py-cord` · `SQLite`
 
 ---
 
